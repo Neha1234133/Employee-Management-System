@@ -1,0 +1,50 @@
+////package net.javaguides.ems.service;
+////
+////import net.javaguides.ems.dto.EmployeeDto;
+////
+////import java.util.List;
+////
+////public interface EmployeeService {
+////
+////    EmployeeDto createEmployee(EmployeeDto employeeDto);
+////
+////    EmployeeDto getEmployeeById(Long employeeId);
+////
+////    List<EmployeeDto> getAllEmployees();
+////}
+//
+//package net.javaguides.ems.service;
+//
+//import net.javaguides.ems.dto.EmployeeDto;
+//
+//import java.util.List;
+//
+//public interface EmployeeService {
+//
+//    EmployeeDto createEmployee(EmployeeDto employeeDto);
+//
+//    EmployeeDto getEmployeeById(Long employeeId);
+//
+//    List<EmployeeDto> getAllEmployees();
+//    void deleteEmployee(Long employeeId);
+//
+//    EmployeeDto updateEmployee(Long employeeId, EmployeeDto updatedEmployee);
+//
+//}
+package net.javaguides.ems.service;
+
+import net.javaguides.ems.dto.EmployeeDto;
+import java.util.List;
+
+public interface EmployeeService {
+
+    EmployeeDto createEmployee(EmployeeDto employeeDto);
+
+    EmployeeDto getEmployeeById(Long employeeId);
+
+    List<EmployeeDto> getAllEmployees();
+
+    EmployeeDto updateEmployee(Long employeeId, EmployeeDto updatedEmployee);
+
+    void deleteEmployee(Long employeeId);
+}
